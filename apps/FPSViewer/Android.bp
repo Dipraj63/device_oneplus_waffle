@@ -3,5 +3,7 @@ android_app_import {
     apk: "FPSViewer.apk",
     presigned: true,
     product_specific: true,
-    dexpreopt: false,
+    dex_preopt: {
+        enabled: false,
+    },
 }
