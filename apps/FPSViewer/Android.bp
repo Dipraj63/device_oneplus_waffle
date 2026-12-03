@@ -2,8 +2,6 @@ android_app_import {
     name: "FPSViewer",
     apk: "FPSViewer.apk",
     presigned: true,
+    preprocessed: true,
     product_specific: true,
-    dex_preopt: {
-        enabled: false,
-    },
 }
