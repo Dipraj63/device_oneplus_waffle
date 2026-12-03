@@ -1,3 +1,8 @@
 allow init sysfs_devices_system_cpu:file { getattr open read write setattr };
 allow vendor_init sysfs_devices_system_cpu:file { getattr open read write setattr };
 allow shell sysfs_devices_system_cpu:file { getattr open read write };
+
+# --- stable_cpu toggle property (post-flash debugging 2026-12-03) ---
+type vendor_stable_cpu_prop, property_type;
+allow shell vendor_stable_cpu_prop:property_service set;
+allow init vendor_stable_cpu_prop:property_service set;
