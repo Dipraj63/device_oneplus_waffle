@@ -15,12 +15,12 @@ on property:persist.vendor.stable_cpu=1
 
 # Live toggle from plain adb shell (shell.test.* is AOSP's shell-settable test prop;
 # persist.vendor.stable_cpu cannot be set by shell — core neverallow, property.te)
-on property:shell.test.stable_cpu=0
+on property:debug.stable_cpu=0
     write /sys/devices/system/cpu/cpufreq/policy0/scaling_governor schedutil
     write /sys/devices/system/cpu/cpufreq/policy2/scaling_governor schedutil
     write /sys/devices/system/cpu/cpufreq/policy5/scaling_governor schedutil
 
-on property:shell.test.stable_cpu=1
+on property:debug.stable_cpu=1
     write /sys/devices/system/cpu/cpufreq/policy0/scaling_governor performance
     write /sys/devices/system/cpu/cpufreq/policy2/scaling_governor performance
     write /sys/devices/system/cpu/cpufreq/policy5/scaling_governor performance
