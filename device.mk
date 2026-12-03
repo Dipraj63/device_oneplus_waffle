@@ -119,3 +119,7 @@ $(call inherit-product, vendor/oneplus/waffle/waffle-vendor.mk)
 # Gaming thermal uncap: flat refresh-rate map (replaces stock 144/120/90/60 ladder)
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display/thermallevel_to_fps.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/thermallevel_to_fps.xml
+
+# Stable-CPU gaming mode: performance governor by default, setprop toggle
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/init/init.waffle-gaming.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.waffle-gaming.rc
