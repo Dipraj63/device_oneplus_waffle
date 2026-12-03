@@ -123,3 +123,5 @@ PRODUCT_COPY_FILES += \
 # Stable-CPU gaming mode: performance governor by default, setprop toggle
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/init/init.waffle-gaming.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.waffle-gaming.rc
+PRODUCT_PACKAGES += \
+    FPSViewer
