@@ -115,3 +115,7 @@ $(call inherit-product, device/oneplus/sm8650-common/common.mk)
 
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/oneplus/waffle/waffle-vendor.mk)
+
+# Gaming thermal uncap: flat refresh-rate map (replaces stock 144/120/90/60 ladder)
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/display/thermallevel_to_fps.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/thermallevel_to_fps.xml
